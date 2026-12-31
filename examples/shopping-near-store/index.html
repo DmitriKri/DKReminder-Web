@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>A shopping list reminder when you arrive at the store — DKReminder</title>
-  <meta name="description" content="Choose a store and add a shopping list in DKReminder. Open the list from the alert after Android detects that you’ve entered the area." />
+  <meta name="description" content="DKReminder reminds you about your shopping list when you’re near the store. Tap the notification to see your list and check off items as you go." />
   <link rel="canonical" href="https://reminder.dvkworks.com/examples/shopping-near-store/" />
   <link rel="alternate" hreflang="en" href="https://reminder.dvkworks.com/examples/shopping-near-store/" />
   <link rel="alternate" hreflang="uk" href="https://reminder.dvkworks.com/examples/shopping-near-store/index-uk.html" />
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="uk_UA" />
   <meta property="og:title" content="A shopping list reminder when you arrive at the store — DKReminder" />
-  <meta property="og:description" content="Choose a store and add a shopping list in DKReminder. Open the list from the alert after Android detects that you’ve entered the area." />
+  <meta property="og:description" content="DKReminder reminds you about your shopping list when you’re near the store. Tap the notification to see your list and check off items as you go." />
   <meta property="og:url" content="https://reminder.dvkworks.com/examples/shopping-near-store/" />
   <meta property="og:image" content="https://reminder.dvkworks.com/assets/og-cover.png" />
   <meta property="og:image:alt" content="DKReminder emblem with a lamp and reminder checklist on a dark background" />
@@ -22,7 +22,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="A shopping list reminder when you arrive at the store — DKReminder" />
-  <meta name="twitter:description" content="Choose a store and add a shopping list in DKReminder. Open the list from the alert after Android detects that you’ve entered the area." />
+  <meta name="twitter:description" content="DKReminder reminds you about your shopping list when you’re near the store. Tap the notification to see your list and check off items as you go." />
   <meta name="twitter:image" content="https://reminder.dvkworks.com/assets/og-cover.png" />
   <meta name="twitter:image:alt" content="DKReminder emblem with a lamp and reminder checklist on a dark background" />
   <link rel="icon" href="../../favicon.ico" sizes="any" />
@@ -57,7 +57,7 @@
           <h1>A shopping list reminder when you arrive at the store</h1>
           <span class="example-pro-badge">Pro</span>
         </div>
-        <p class="examples-lead">Make your list ahead of time and choose a store. DKReminder alerts you after Android detects that you’ve entered the area you selected.</p>
+        <p class="examples-lead">Make your shopping list ahead of time. DKReminder reminds you about it when you’re near the store.</p>
         <div class="example-actions">
           <a class="example-primary-action" href="https://play.google.com/store/apps/details?id=ua.dkreminder">Open in Google Play</a>
           <a class="example-secondary-action" href="#settings">See the settings</a>
@@ -141,20 +141,22 @@
         <figure class="example-timeline-card example-arrival-timeline">
           <figcaption>Sequence of events</figcaption>
           <ol class="example-time-sequence example-arrival-sequence" role="list">
-            <li><span>Save the list</span></li>
-            <li class="is-start"><span>Android detects entry</span></li>
-            <li><span>Open the list from the alert</span></li>
-            <li><span>Finish the alert</span></li>
+            <li><span>Make a shopping list</span></li>
+            <li class="is-start"><span>Get the reminder near the store</span></li>
+            <li><span>Check off what you pick up</span></li>
+            <li><span>Mark the reminder Done</span></li>
           </ol>
         </figure>
-        <p class="examples-section-lead">Tap the notification to open the alert screen. Open “Groceries” there and check off items as you pick them up. When you’re ready to finish the alert, tap <strong>Done</strong>.</p>
+        <p class="examples-section-lead">Tap the notification to see your shopping list and check off items as you pick them up. When you finish shopping, tap <strong>Done</strong>.</p>
       </section>
 
       <section class="example-note" aria-labelledby="important-title">
         <div><span class="example-pro-badge">Pro</span></div>
         <div>
           <h2 id="important-title">What to know</h2>
-          <p>Location reminders require Pro, precise location, and the “Allow all the time” permission. When the app is in the background, Android may report entry with a delay. If you save the reminder while already inside the area, it waits for you to leave and enter again.</p>
+          <p>You may get the reminder a little later than expected. The timing depends on how quickly Android updates your location after you arrive.</p>
+          <p>If you set up the reminder while you’re already there, it will wait until you leave and come back.</p>
+          <p>Location reminders require Pro, precise location, and the “Allow all the time” permission.</p>
           <p><a href="../../help/location-reminders.html#permissions">Android permissions for location reminders</a></p>
           <p><a href="../../help/checklists.html#during-alert">How to use a list during an alert</a></p>
         </div>

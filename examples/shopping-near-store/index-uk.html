@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Нагадування зі списком покупок біля магазину — DKReminder</title>
-  <meta name="description" content="Додайте магазин і список покупок у DKReminder. Відкрийте список, коли отримаєте сигнал після того, як Android визначить прибуття до зони." />
+  <meta name="description" content="DKReminder нагадає про список покупок біля магазину. Торкніться сповіщення, щоб побачити список і позначити, що вже взяли." />
   <link rel="canonical" href="https://reminder.dvkworks.com/examples/shopping-near-store/index-uk.html" />
   <link rel="alternate" hreflang="en" href="https://reminder.dvkworks.com/examples/shopping-near-store/" />
   <link rel="alternate" hreflang="uk" href="https://reminder.dvkworks.com/examples/shopping-near-store/index-uk.html" />
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="uk_UA" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="Нагадування зі списком покупок біля магазину — DKReminder" />
-  <meta property="og:description" content="Додайте магазин і список покупок у DKReminder. Відкрийте список, коли отримаєте сигнал після того, як Android визначить прибуття до зони." />
+  <meta property="og:description" content="DKReminder нагадає про список покупок біля магазину. Торкніться сповіщення, щоб побачити список і позначити, що вже взяли." />
   <meta property="og:url" content="https://reminder.dvkworks.com/examples/shopping-near-store/index-uk.html" />
   <meta property="og:image" content="https://reminder.dvkworks.com/assets/og-cover.png" />
   <meta property="og:image:alt" content="Емблема DKReminder з лампою та списком нагадувань на темному тлі" />
@@ -22,7 +22,7 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Нагадування зі списком покупок біля магазину — DKReminder" />
-  <meta name="twitter:description" content="Додайте магазин і список покупок у DKReminder. Відкрийте список, коли отримаєте сигнал після того, як Android визначить прибуття до зони." />
+  <meta name="twitter:description" content="DKReminder нагадає про список покупок біля магазину. Торкніться сповіщення, щоб побачити список і позначити, що вже взяли." />
   <meta name="twitter:image" content="https://reminder.dvkworks.com/assets/og-cover.png" />
   <meta name="twitter:image:alt" content="Емблема DKReminder з лампою та списком нагадувань на темному тлі" />
   <link rel="icon" href="../../favicon.ico" sizes="any" />
@@ -57,7 +57,7 @@
           <h1>Нагадування зі списком покупок біля магазину</h1>
           <span class="example-pro-badge">Pro</span>
         </div>
-        <p class="examples-lead">Складіть список заздалегідь і виберіть магазин. DKReminder нагадає про покупки після того, як Android визначить, що ви зайшли у вибрану зону.</p>
+        <p class="examples-lead">Складіть список покупок заздалегідь. DKReminder нагадає про нього, коли ви будете біля магазину.</p>
         <div class="example-actions">
           <a class="example-primary-action" href="https://play.google.com/store/apps/details?id=ua.dkreminder">Відкрити в Google Play</a>
           <a class="example-secondary-action" href="#settings">Подивитися налаштування</a>
@@ -141,20 +141,22 @@
         <figure class="example-timeline-card example-arrival-timeline">
           <figcaption>Послідовність дій</figcaption>
           <ol class="example-time-sequence example-arrival-sequence" role="list">
-            <li><span>Зберегли список</span></li>
-            <li class="is-start"><span>Android визначив вхід у зону</span></li>
-            <li><span>Відкрили список на екрані сигналу</span></li>
-            <li><span>Завершили сигнал</span></li>
+            <li><span>Склали список покупок</span></li>
+            <li class="is-start"><span>Отримали нагадування біля магазину</span></li>
+            <li><span>Позначили у списку, що вже взяли</span></li>
+            <li><span>Завершили нагадування</span></li>
           </ol>
         </figure>
-        <p class="examples-section-lead">Торкніться сповіщення, щоб відкрити екран сигналу. Там відкрийте список «Покупки» й позначайте товари, які взяли. Щоб завершити сигнал, окремо натисніть <strong>Справу виконано</strong>.</p>
+        <p class="examples-section-lead">Торкніться сповіщення, щоб побачити список і позначити, що вже взяли. Коли закінчите покупки, натисніть <strong>Справу виконано</strong>.</p>
       </section>
 
       <section class="example-note" aria-labelledby="important-title">
         <div><span class="example-pro-badge">Pro</span></div>
         <div>
           <h2 id="important-title">Що варто знати</h2>
-          <p>Для нагадування за місцем потрібні Pro, точне місцезнаходження і дозвіл на фоновий доступ «Дозволяти завжди». У фоні Android може повідомити про вхід у зону із затримкою. Якщо зберегти нагадування вже всередині зони, воно чекатиме виходу й наступного входу.</p>
+          <p>Після прибуття нагадування може надійти із затримкою. Це залежить від того, як швидко Android визначить ваше місцезнаходження.</p>
+          <p>Якщо ви створите нагадування, коли вже на місці, воно спрацює після того, як ви підете звідти й повернетеся.</p>
+          <p>Для нагадування за місцем потрібні Pro, точне місцезнаходження і дозвіл на фоновий доступ «Дозволяти завжди».</p>
           <p><a href="../../help/location-reminders-uk.html#permissions">Дозволи Android для нагадувань за місцем</a></p>
           <p><a href="../../help/checklists-uk.html#during-alert">Як працювати зі списком під час сигналу</a></p>
         </div>
