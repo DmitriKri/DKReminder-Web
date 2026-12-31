@@ -859,6 +859,14 @@ h3 {
   color: var(--muted);
 }
 
+.help-heading-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.help-heading-with-icon > img { flex: none; }
+
 .help-card ul {
   margin: auto 0 0;
   padding-left: 1.15rem;
@@ -868,9 +876,22 @@ h3 {
 
 .help-card li { margin-top: 4px; }
 
-.help-card:last-child:nth-child(odd) {
+.help-card.help-card--examples {
   grid-column: 1 / -1;
-  min-height: 190px;
+  min-height: 0;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-color: var(--blue);
+}
+
+.help-card--examples p { margin-bottom: 0; }
+
+.help-examples-art {
+  flex: none;
+  width: clamp(155px, 22vw, 280px);
+  height: auto;
 }
 
 .help-card-status {
@@ -1605,8 +1626,8 @@ h3 {
   .help-example-grid { grid-template-columns: 1fr; }
   .help-hero--illustrated { grid-template-columns: 1fr; }
   .help-hero-art { max-width: 420px; justify-self: center; }
-  .help-card:last-child:nth-child(odd) { grid-column: auto; min-height: 0; }
   .help-card { min-height: 0; padding: 24px; }
+  .help-examples-art { display: none; }
   .help-article { padding: 26px 20px; border-radius: 18px; }
   .help-article h1 { font-size: 1.85rem; }
   .help-on-this-page ul { columns: 1; }
