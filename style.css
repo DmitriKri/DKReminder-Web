@@ -2079,6 +2079,10 @@ h3 {
   margin-top: 28px;
 }
 
+.example-timeline-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .example-timeline-card {
   padding: 22px;
   border: 1px solid var(--line);
